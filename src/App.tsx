@@ -1,17 +1,12 @@
-import Carousel from "./Components/Carousel";
+// import ThreeDHoverGallery from "./components/lightswind/3d-hover-gallery"
+
+import ThreeDHoverGallery from "./Components/lightswind/3d-hover-gallery"
 
 const App = () => {
   return (
-    <div style={{ height: "600px", position: "relative" }}>
-  <Carousel
-    baseWidth={300}
-    autoplay={true}
-    autoplayDelay={3000}
-    pauseOnHover={true}
-    loop={true}
-    round={false}
-  />
-</div>
+    <div className="p-15">
+      <ThreeDHoverGallery />
+    </div>
   )
 }
 
